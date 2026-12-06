@@ -1,0 +1,28 @@
+{
+  "slug": "mercadolivre-shopee-cross-platform-margin-ar",
+  "name": "MercadoLivre-Shopee Cross-Platform Margin Arbitrage Guard",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • E-commerce FinOps",
+  "pitch_summary": "Automates real-time margin reconciliation by injecting a side panel overlay that calculates net profit after platform-specific fees, shipping subsidies, and tax nexus deductions. Prevents 'hidden loss' by alerting sellers when cross-platform price parity drops below a 12% net margin threshold.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "calculate_net_margin_parity",
+    "reconcile_shipping_subsidy_leakage",
+    "sync_tax_nexus_threshold"
+  ],
+  "sample_payload": {
+    "sku_id": "ML-SHP-99821",
+    "platform_fee_rate": 0.16,
+    "shipping_cost_actual": 24.5,
+    "tax_nexus_state": "SP",
+    "is_full_fulfillment": true,
+    "target_margin_floor": 0.12
+  },
+  "scopes": [
+    "sidePanel",
+    "storage",
+    "scripting",
+    "webRequest"
+  ],
+  "payment_url": "https://buy.stripe.com/9B68wR0NH8Ge6G85bZ9N040"
+}
